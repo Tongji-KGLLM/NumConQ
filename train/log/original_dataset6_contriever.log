@@ -1,0 +1,39 @@
+nohup: ignoring input
+/data/hwt/miniconda3/envs/rag/lib/python3.8/site-packages/transformers/tokenization_utils_base.py:1601: FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: https://github.com/huggingface/transformers/issues/31884
+  warnings.warn(
+/data/hwt/miniconda3/envs/rag/lib/python3.8/site-packages/torch/_utils.py:831: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+Some weights of the model checkpoint at /data/wff/hf_cache/contriever/ were not used when initializing Contriever: ['pooler.dense.bias', 'pooler.dense.weight']
+- This IS expected if you are initializing Contriever from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing Contriever from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+[01/14/2025 17:49:13] {finetuning.py:235} INFO - [Network] Total number of parameters : 108.891648 M
+[01/14/2025 17:49:13] {finetuning.py:249} INFO - Start training
+[01/14/2025 17:49:13] {finetuning.py:59} INFO - Number of samples: 3345
+[01/14/2025 17:49:13] {finetuning.py:60} INFO - Batch size: 64
+[01/14/2025 17:49:13] {finetuning.py:61} INFO - Steps per epoch: 52
+[01/14/2025 17:49:15] {finetuning.py:198} INFO - eval acc: 16.07% | eval mrr: 0.279
+[01/14/2025 17:49:15] {finetuning.py:71} INFO - Start epoch 1, number of batches: 52
+[01/14/2025 17:49:41] {finetuning.py:71} INFO - Start epoch 2, number of batches: 52
+[01/14/2025 17:50:06] {finetuning.py:101} INFO - 100 / 620 | train/accuracy: 57.734 | train/loss: 1.126 | train/stdk: 0.164 | train/stdq: 0.165 | lr: 8.37e-05 | Memory: 12.0 GiB
+[01/14/2025 17:50:07] {finetuning.py:198} INFO - eval acc: 43.99% | eval mrr: 0.609
+[01/14/2025 17:50:09] {finetuning.py:71} INFO - Start epoch 3, number of batches: 52
+[01/14/2025 17:50:35] {finetuning.py:71} INFO - Start epoch 4, number of batches: 52
+[01/14/2025 17:50:58] {finetuning.py:101} INFO - 200 / 620 | train/accuracy: 80.484 | train/loss: 0.498 | train/stdk: 0.198 | train/stdq: 0.195 | lr: 6.76e-05 | Memory: 12.0 GiB
+[01/14/2025 17:50:59] {finetuning.py:198} INFO - eval acc: 48.73% | eval mrr: 0.640
+[01/14/2025 17:51:03] {finetuning.py:71} INFO - Start epoch 5, number of batches: 52
+[01/14/2025 17:51:30] {finetuning.py:71} INFO - Start epoch 6, number of batches: 52
+[01/14/2025 17:51:50] {finetuning.py:101} INFO - 300 / 620 | train/accuracy: 89.125 | train/loss: 0.301 | train/stdk: 0.220 | train/stdq: 0.205 | lr: 5.15e-05 | Memory: 12.0 GiB
+[01/14/2025 17:51:52] {finetuning.py:198} INFO - eval acc: 52.12% | eval mrr: 0.669
+[01/14/2025 17:51:58] {finetuning.py:71} INFO - Start epoch 7, number of batches: 52
+[01/14/2025 17:52:24] {finetuning.py:71} INFO - Start epoch 8, number of batches: 52
+[01/14/2025 17:52:42] {finetuning.py:101} INFO - 400 / 620 | train/accuracy: 93.500 | train/loss: 0.189 | train/stdk: 0.235 | train/stdq: 0.225 | lr: 3.54e-05 | Memory: 12.0 GiB
+[01/14/2025 17:52:43] {finetuning.py:198} INFO - eval acc: 55.33% | eval mrr: 0.697
+[01/14/2025 17:52:52] {finetuning.py:71} INFO - Start epoch 9, number of batches: 52
+[01/14/2025 17:53:18] {finetuning.py:71} INFO - Start epoch 10, number of batches: 52
+[01/14/2025 17:53:34] {finetuning.py:101} INFO - 500 / 620 | train/accuracy: 95.797 | train/loss: 0.125 | train/stdk: 0.250 | train/stdq: 0.234 | lr: 1.93e-05 | Memory: 12.0 GiB
+[01/14/2025 17:53:36] {finetuning.py:198} INFO - eval acc: 54.65% | eval mrr: 0.692
+[01/14/2025 17:53:46] {finetuning.py:71} INFO - Start epoch 11, number of batches: 52
+[01/14/2025 17:54:12] {finetuning.py:71} INFO - Start epoch 12, number of batches: 52
+[01/14/2025 17:54:26] {finetuning.py:101} INFO - 600 / 620 | train/accuracy: 96.781 | train/loss: 0.099 | train/stdk: 0.258 | train/stdq: 0.242 | lr: 3.22e-06 | Memory: 12.0 GiB
+[01/14/2025 17:54:28] {finetuning.py:198} INFO - eval acc: 56.51% | eval mrr: 0.711
+Done

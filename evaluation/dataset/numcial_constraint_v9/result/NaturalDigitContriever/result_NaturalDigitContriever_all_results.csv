@@ -1,0 +1,63 @@
+dimension,label,p,r
+type,less_than,0.4774,0.3609
+type,greater_than,0.4550,0.3581
+type,dot,0.1289,0.6589
+type,range,0.3242,0.4868
+constraint,age,0.4685,0.3308
+constraint,gender,0.5882,0.2618
+constraint,hypertension,0.5264,0.1908
+constraint,bmi,0.6143,0.1538
+constraint,smoking_history,0.5632,0.2982
+constraint,heart_disease,0.5626,0.2227
+constraint,HbA1c_level,0.5996,0.1536
+constraint,blood_glucose_level,0.4522,0.2948
+constraint,Genre,0.1106,0.6554
+constraint,Released_Year,0.1703,0.5794
+constraint,Runtime,0.1482,0.5054
+constraint,Certificate,0.1411,0.4647
+constraint,Director,0.1589,0.9686
+constraint,IMDB_Rating,0.2511,0.6615
+constraint,Star1,0.1068,0.9045
+constraint,Meta_score,0.1249,0.6511
+constraint,No_of_Votes,0.1219,0.5052
+constraint,Gross,0.1799,0.4377
+constraint,Star2,0.0977,0.9213
+constraint,Star3,0.0912,0.8904
+constraint,Star4,0.0750,0.7351
+constraint,Sport,0.4104,0.5036
+constraint,Country,0.4228,0.5824
+constraint,Revenue (USD),0.4258,0.4557
+constraint,Average Player Salary (USD),0.3028,0.6976
+constraint,Total Teams,0.3577,0.5420
+constraint,Viewership,0.3650,0.4873
+constraint,Founded Year,0.5169,0.4534
+constraint,Top Team,0.3555,0.8130
+constraint,League Name,0.6210,0.0740
+constraint,Sex,0.3895,0.2529
+constraint,Team,0.3971,0.4185
+constraint,Season,0.4032,0.2887
+constraint,Height,0.3425,0.3166
+constraint,Medal,0.4022,0.2658
+constraint,Weight,0.3568,0.3349
+constraint,Event,0.3272,0.4094
+constraint,Year,0.2386,0.3501
+constraint,City,0.4081,0.3689
+constraint,Age,0.4224,0.4091
+constraint,Location Full,0.3458,0.6055
+constraint,Academic Reputation,0.3481,0.5709
+constraint,Size,0.3734,0.6285
+constraint,Location,0.3215,0.5297
+constraint,Faculty Student,0.3214,0.5124
+constraint,Employer Reputation,0.3402,0.5488
+constraint,Citations per Faculty,0.3496,0.5651
+constraint,2025 Rank,0.1192,0.6463
+numerical,two-digit,0.3753,0.4522
+numerical,one-digit,0.4334,0.4246
+numerical,three-digit,0.3056,0.3666
+numerical,4-digit,0.3055,0.4166
+numerical,5-digit,0.0957,0.4258
+numerical,9-digit,0.2095,0.4289
+numerical,7-digit,0.2230,0.5931
+numerical,6-digit,0.1220,0.5264
+numerical,8-digit,0.2435,0.5588
+numerical,10-digit,0.4080,0.4706

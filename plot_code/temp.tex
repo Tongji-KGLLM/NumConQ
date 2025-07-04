@@ -1,0 +1,20 @@
+\begin{table}[htbp]
+\centering
+\caption{Performance Comparison of Models in Known and Unseen Constraint Scenarios}
+\label{tab:performance}
+\begin{tabular}{lcccccc}
+\toprule
+\textbf{Model} & \textbf{Dataset} & \textbf{Metric} & \textbf{k=1} & \textbf{k=5} & \textbf{k=20} & \textbf{k=100} \\
+\midrule
+\multirow{4}{*}{Contriever} & \multirow{2}{*}{Known} & Precision@k & 22.05 & 12.81 & 6.39 & 2.21 \\
+                                &                              & Recall@k & 12.76 & 28.88 & 46.92 & 70.33 \\
+                                & \multirow{2}{*}{Unseen} & Precision@k & 8.79 & 4.31 & 2.21 & 0.87 \\
+                                &                              & Recall@k & 7.14 & 15.79 & 28.05 & 48.23 \\
+\midrule
+\multirow{4}{*}{NsContriever} & \multirow{2}{*}{Known} & Precision@k & 52.29 & 26.88 & 11.86 & 3.16 \\
+                                &                              & Recall@k & 31.37 & 55.70 & 77.16 & 92.11 \\
+                                & \multirow{2}{*}{Unseen} & Precision@k & 13.78 & 7.39 & 3.64 & 1.28 \\
+                                &                              & Recall@k & 8.03 & 18.86 & 33.45 & 58.85 \\
+\bottomrule
+\end{tabular}
+\end{table}

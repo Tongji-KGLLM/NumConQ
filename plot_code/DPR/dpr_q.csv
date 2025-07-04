@@ -1,0 +1,63 @@
+dimension,label,p,r
+type,less_than,0.0490,0.1304
+type,greater_than,0.0600,0.1459
+type,dot,0.0204,0.1575
+type,range,0.0345,0.1276
+constraint,age,0.0323,0.0662
+constraint,gender,0.0296,0.0517
+constraint,hypertension,0.0455,0.0769
+constraint,HbA1c_level,0.0175,0.0333
+constraint,smoking_history,0.0177,0.0389
+constraint,blood_glucose_level,0.0396,0.0777
+constraint,heart_disease,0.0316,0.0613
+constraint,bmi,0.0109,0.0213
+constraint,Genre,0.0127,0.0906
+constraint,Released_Year,0.0353,0.1546
+constraint,Director,0.0137,0.0968
+constraint,IMDB_Rating,0.0208,0.0643
+constraint,Star1,0.0075,0.0753
+constraint,Meta_score,0.0028,0.0214
+constraint,No_of_Votes,0.0059,0.0451
+constraint,Star2,0.0094,0.0940
+constraint,Certificate,0.0059,0.0356
+constraint,Star3,0.0044,0.0442
+constraint,Gross,0.0051,0.0362
+constraint,Runtime,0.0106,0.0646
+constraint,Star4,0.0025,0.0250
+constraint,Sport,0.0435,0.1725
+constraint,Country,0.0452,0.1262
+constraint,Revenue (USD),0.0443,0.1254
+constraint,Average Player Salary (USD),0.0654,0.2333
+constraint,Total Teams,0.0427,0.1289
+constraint,Viewership,0.0404,0.1805
+constraint,Top Team,0.0955,0.3935
+constraint,Founded Year,0.0439,0.1779
+constraint,League Name,0.0438,0.0594
+constraint,Sex,0.0535,0.2295
+constraint,Team,0.0511,0.2393
+constraint,Season,0.0475,0.2181
+constraint,Height,0.0424,0.2078
+constraint,Year,0.0507,0.2997
+constraint,Weight,0.0381,0.2003
+constraint,Medal,0.0306,0.1430
+constraint,Event,0.0551,0.2970
+constraint,Age,0.0435,0.2238
+constraint,City,0.0566,0.2404
+constraint,Academic Reputation,0.0777,0.2375
+constraint,Citations per Faculty,0.0729,0.2032
+constraint,Location Full,0.0925,0.2919
+constraint,Employer Reputation,0.0644,0.1843
+constraint,Faculty Student,0.0702,0.2493
+constraint,Location,0.0112,0.0320
+constraint,Size,0.0629,0.1718
+constraint,2025 Rank,0.0600,0.3369
+numerical,1-digit,0.0471,0.1271
+numerical,3-digit,0.0334,0.1369
+numerical,2-digit,0.0385,0.1372
+numerical,4-digit,0.0428,0.2239
+numerical,5-digit,0.0047,0.0412
+numerical,8-digit,0.0435,0.1662
+numerical,6-digit,0.0064,0.0485
+numerical,7-digit,0.0407,0.1555
+numerical,9-digit,0.0132,0.0518
+numerical,10-digit,0.0460,0.1313
